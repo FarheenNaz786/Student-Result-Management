@@ -1,0 +1,49 @@
+Student Result Management System – Project Report
+
+Introduction
+This project is a simple and efficient Result Management System developed using Python and SQLite. It helps manage student information, store marks, and generate results.
+
+ Objective
+- To demonstrate knowledge of Python, SQL, and database operations.
+- To build a clean and beginner-friendly project suitable for internships and placements.
+
+ Technologies Used
+- Python 3
+- SQLite database
+- SQLite3 Python module
+
+ Functionalities
+1. Add Student  
+2. Add Marks  
+3. View Result  
+4. Auto PASS/FAIL evaluation  
+
+ Database Design
+Table: students  
+- id  
+- name  
+- roll  
+
+Table: marks  
+- id  
+- roll  
+- subject  
+- marks  
+
+ Output Example
+===== Student Result Management =====
+1. Add Student
+2. Add Marks
+3. View Result
+
+Result:
+Name: Rahul
+Roll: 101
+Maths: 78
+Science: 67
+Total: 145
+Percentage: 72.5
+Status: PASS
+
+ Conclusion
+This project successfully demonstrates Python + SQL skills and is ideal for beginners
